@@ -7,3 +7,4 @@
 ## 索引
 
 - [如何有效地学习：自测与间隔复习](how-to-learn-effectively.md)（2026-12-23）
+- [刻意练习：一万小时是真的吗？](deliberate-practice.md)（2026-12-24）
